@@ -1,6 +1,7 @@
 # Tablero para ChatGPT
 
 ## Conectar el plugin privado de Sites
+Para otra cuenta personal con acceso a ChatGPT Sites, consulta [cómo publicar una segunda instancia privada](../sites/README.md).
 
 El piloto privado **Tablero Kanban** funciona en ChatGPT Sites con un servidor MCP alojado. El acceso está limitado a la cuenta propietaria. La dirección personal se consulta en Sites y se mantiene fuera del repositorio público. Para usar el servidor local, sigue el [README](../README.md).
 
