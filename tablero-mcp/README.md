@@ -1,6 +1,6 @@
 # tablero-mcp
 
-Servidor [MCP](https://modelcontextprotocol.io) que permite a Claude leer y actualizar tus tableros Kanban de **tablero**
+Servidor [MCP](https://modelcontextprotocol.io) que permite a clientes compatibles leer y actualizar tus tableros Kanban de **tablero**
 (la app web en [tablero-moros.web.app](https://tablero-moros.web.app)). Con él puedes pedirle a Claude cosas como:
 
 - "¿Qué tarjetas me quedan pendientes en el tablero del proyecto?"
@@ -10,7 +10,17 @@ Servidor [MCP](https://modelcontextprotocol.io) que permite a Claude leer y actu
 Corre en tu equipo y entra con **tu propia cuenta de Google**, la misma con la que usas el tablero. No necesitas Firebase,
 claves, servidores ni conocer ningún código.
 
-## Instalación
+## ChatGPT Desktop y Codex
+
+Con Node.js 22 o superior, ejecuta `npx -y tablero-mcp login` en el entorno que iniciará el servidor. Usa tu cuenta de Google de Tablero. En ChatGPT Desktop abre **Settings → MCP servers → Add server**. Elige **STDIO**, nombre `tablero`, comando `npx` y argumentos separados `-y` y `tablero-mcp`. Guarda y pulsa **Restart**.
+
+También puedes registrarlo con `codex mcp add tablero -- npx -y tablero-mcp`. Los clientes que usan el mismo host de Codex comparten la configuración. Windows y WSL pueden usar distintos directorios de usuario. Comprueba con `/mcp` y pide «Lista mis tableros». [Guía oficial](https://learn.chatgpt.com/docs/extend/mcp).
+
+## ChatGPT desde otros dispositivos
+
+El plugin remoto está en desarrollo. Consulta la [guía del servidor, empaquetado y revisión](docs/chatgpt.md). Guardar la configuración local en tu cuenta no habilita esas herramientas en el móvil. La disponibilidad del plugin depende de su publicación y del cliente.
+
+## Claude · Instalación
 
 Necesitas **Node.js 22 o superior** y haber entrado al menos una vez en la web del tablero con tu cuenta de Google
 (ahí creas tus tableros). Después, una sola orden:

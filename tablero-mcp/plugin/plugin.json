@@ -1,0 +1,26 @@
+{
+  "name": "tablero",
+  "version": "0.2.0",
+  "description": "Consulta tableros Kanban y gestiona tarjetas de Tablero con tu cuenta de Google.",
+  "author": { "name": "Daniel Moros" },
+  "homepage": "https://tablero-moros.web.app",
+  "repository": "https://github.com/danielitomoros03/moros-mcp",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Tablero",
+    "shortDescription": "Consulta pendientes y organiza tus tarjetas Kanban",
+    "longDescription": "Consulta prioridades, revisa comentarios y mueve tarjetas entre columnas. Crea tareas, actualiza responsables y fechas, comenta avances y archiva tarjetas con los permisos de tu cuenta de Tablero.",
+    "developerName": "Daniel Moros",
+    "category": "Productivity",
+    "websiteURL": "https://tablero-moros.web.app",
+    "supportURL": "https://github.com/danielitomoros03/moros-mcp/issues",
+    "defaultPrompt": [
+      "Lista mis tableros.",
+      "Muéstrame las tareas urgentes de mi tablero.",
+      "Resume las tarjetas en curso y sus fechas de entrega."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  }
+}

@@ -70,6 +70,7 @@ export interface ServiceOptions {
   db: Firestore
   /** The signed-in user. Everything Claude writes is attributed to this uid, because that is what the rules require. */
   uid: string
+  via?: 'claude' | 'chatgpt'
 }
 
 export type Service = ReturnType<typeof createService>
@@ -120,12 +121,9 @@ function toBoard(id: string, data: DocumentData): BoardDoc {
   }
 }
 
-// Marks what Claude did in the history; the rules do not allow extra fields on comments or cards, but `data` is free-form.
-const VIA = { via: 'claude' }
-
 const isDenied = (error: unknown) => (error as { code?: string })?.code === 'permission-denied'
 
-export function createService({ db, uid: me }: ServiceOptions) {
+export function createService({ db, uid: me, via = 'claude' }: ServiceOptions) {
   const profileCache = new Map<string, Profile | null>()
 
   const boardRef = (boardId: string) => doc(db, 'boards', boardId)
@@ -232,7 +230,7 @@ export function createService({ db, uid: me }: ServiceOptions) {
       cardTitle: card.title,
       actorId: me,
       at: serverTimestamp(),
-      data: { ...draft.data, ...VIA },
+      data: { ...draft.data, via },
     })
   }
 
