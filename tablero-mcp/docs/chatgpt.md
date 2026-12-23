@@ -1,6 +1,23 @@
 # Tablero para ChatGPT
 
-Estado de desarrollo. La conexión local se explica en el [README](../README.md). Para usar Tablero con el equipo apagado se necesita un servicio HTTPS permanente y un plugin disponible en la cuenta y dispositivo. Antes de anunciar compatibilidad con Plus, probar una instalación real en web, iOS y Android. [Disponibilidad de plugins](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt).
+## Conectar el plugin privado de Sites
+
+El piloto privado **Tablero Kanban** funciona en ChatGPT Sites con un servidor MCP alojado. El acceso está limitado a la cuenta propietaria. La dirección personal se consulta en Sites y se mantiene fuera del repositorio público. Para usar el servidor local, sigue el [README](../README.md).
+
+1. Abre el sitio **Tablero Kanban** en un navegador con tu sesión de ChatGPT. Pulsa **Continuar con Google** y selecciona tu cuenta de Tablero. Si el navegador integrado bloquea la ventana, abre el enlace en Safari o Chrome y permite la ventana emergente para ese sitio.
+2. Cuando aparezca **Cuenta vinculada**, abre [Plugins](https://chatgpt.com/plugins) en el mismo espacio de ChatGPT. Busca **Tablero Kanban** entre tus plugins personales. Si ya está instalado, abre un chat nuevo. Si aparece **Instalar** o **Conectar**, completa ese paso.
+3. Selecciona el plugin y prueba «Lista mis tableros». Comprueba el resultado con la aplicación de Tablero. Para probar desde otro dispositivo, abre esa misma cuenta y espacio. La [disponibilidad de plugins](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) depende del cliente.
+4. Pulsa **Desconectar Tablero** en el sitio para eliminar la sesión guardada. Puedes retirar también la conexión del plugin desde ChatGPT. Los mensajes anteriores y las tarjetas ya modificadas se conservan.
+
+### Qué autoriza cada paso
+
+Sites verifica la identidad de ChatGPT antes de pasar las solicitudes al servidor. La vinculación con Google permite consultar y actualizar Tablero con los permisos que esa persona tiene en Firebase. La sesión de Firebase se almacena cifrada en R2 por usuario, con una clave secreta del sitio. Los resultados pueden incluir datos de miembros, comentarios e historial. Las acciones de escritura se atribuyen a la cuenta vinculada.
+
+Si ChatGPT solicita vincular de nuevo, desconecta y vuelve a entrar en el sitio. Un error 401 al llamar directamente a la URL privada desde una terminal puede indicar que falta la autorización de ChatGPT. Nunca pegues tokens en un chat o una incidencia.
+
+## Distribución pública
+
+La versión privada se aloja y versiona en Sites. El resto de esta guía describe el servidor independiente de este repositorio para una futura presentación al directorio público. Requiere su propia URL, proveedor OAuth y revisión de OpenAI.
 
 ## Conexión tras la publicación
 

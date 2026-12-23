@@ -7,7 +7,7 @@ Servidor [MCP](https://modelcontextprotocol.io) que permite a clientes compatibl
 - "Toma la tarjeta de mayor prioridad, impleméntala y muévela a Hecho con un comentario de qué cambió."
 - "Anota como tarjeta estas tres ideas que acabamos de hablar."
 
-Corre en tu equipo y entra con **tu propia cuenta de Google**, la misma con la que usas el tablero. No necesitas Firebase,
+El servidor local corre en tu equipo y entra con **tu propia cuenta de Google**, la misma con la que usas el tablero. No necesitas Firebase,
 claves, servidores ni conocer ningún código.
 
 ## ChatGPT Desktop y Codex
@@ -18,7 +18,9 @@ También puedes registrarlo con `codex mcp add tablero -- npx -y tablero-mcp`. L
 
 ## ChatGPT desde otros dispositivos
 
-El plugin remoto está en desarrollo. Consulta la [guía del servidor, empaquetado y revisión](docs/chatgpt.md). Guardar la configuración local en tu cuenta no habilita esas herramientas en el móvil. La disponibilidad del plugin depende de su publicación y del cliente.
+Si ya tienes el plugin privado **Tablero Kanban**, abre su sitio en ChatGPT Sites y pulsa **Continuar con Google**. Usa la misma cuenta que en Tablero. En un chat nuevo selecciona el plugin y pide «Lista mis tableros». Puedes hacerlo sin mantener el ordenador encendido en los clientes donde aparezca el plugin.
+
+El piloto es privado. La publicación en el directorio general está pendiente. Consulta la [guía de conexión, despliegue y revisión](docs/chatgpt.md).
 
 ## Claude · Instalación
 
